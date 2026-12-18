@@ -21,7 +21,11 @@ An open, regularly updated **CC BY 4.0** dataset measuring catalog size, episode
 
 ---
 
-## Key Industry Findings (Snapshot: `2026-12-17`)
+## New research
+
+[How far do nine free episodes take you?](./docs/preview-2026-12-17.md) compares preview lengths and episode counts using the December 17 extract. The [latest platform CSV](./data/short-drama-apps.csv) updates separately.
+
+## Key Industry Findings (November 2026 archive)
 
 Across **14,944 verified catalog entries** spanning 18 vertical micro-drama streaming apps and 8 languages (`en`, `es`, `pt`, `id`, `de`, `fr`, `ja`, `ko`):
 
@@ -40,7 +44,7 @@ Across **14,944 verified catalog entries** spanning 18 vertical micro-drama stre
 
 ---
 
-## App-Level Summary Table (`2026-12-17`)
+## App-Level Summary Table (November 2026 archive)
 
 | App | Catalog Listings (8 Langs) | Median Total Episodes | Median Free Episodes | Free-Ep Sample (`n`) | Est. Median Finish Cost (USD) | App Guide |
 | :--- | ---: | ---: | ---: | ---: | ---: | :--- |
